@@ -787,3 +787,8 @@ input[type="date"].num-input { min-width: 0; padding: 10px 8px; font-size: 14px;
 .section-sub { margin: -6px 0 14px; font-size: 13px; color: var(--text-2); }
 .result-amount.is-refund { color: var(--good); }
 .mt-18 { margin-top: 18px; }
+
+@media (max-width: 480px) {
+  select { font-size: 14px; padding-left: 10px; padding-right: 34px; }
+  .tab { font-size: 14px; }
+}
