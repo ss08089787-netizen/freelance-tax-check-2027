@@ -792,3 +792,7 @@ input[type="date"].num-input { min-width: 0; padding: 10px 8px; font-size: 14px;
   select { font-size: 14px; padding-left: 10px; padding-right: 34px; }
   .tab { font-size: 14px; }
 }
+
+/* 진단 내역: 라벨 한 줄 고정, 긴 값은 줄바꿈 */
+#checkDiag .row dt { flex: 0 0 auto; white-space: nowrap; }
+#checkDiag .row dd { white-space: normal; text-align: right; }
