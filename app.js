@@ -732,6 +732,12 @@
     if (q.get('cprior') !== null) chk.prior.setAmount(q.get('cprior'));
     if (q.get('cgroup') && GROUPS[q.get('cgroup')]) chk.group.value = q.get('cgroup');
     if (q.get('cnew') === '1') { chk.isNew.checked = true; chk.prior.disabled = true; }
+    if (q.get('ck')) {
+      q.get('ck').split(',').forEach(function (k) {
+        var box = document.querySelector('input[name="ck"][value="' + k.trim() + '"]');
+        if (box) box.checked = true;
+      });
+    }
 
     recalcCalc();
     recalcCheck();
