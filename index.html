@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 프리랜서 3.3% 환급 계산기 · 알바 종합소득세 환급액 10초 확인</title>
+<meta name="description" content="연 수입(3.3% 떼기 전)과 업종만 넣으면 2026년 귀속 종합소득세 단순경비율·소득공제·기납부 3.3%를 반영해 2027년 5월 신고 때 받을 예상 환급액(또는 추가납부액)을 10초에 계산. 수입 구간·간편장부·놓치기 쉬운 경비까지 체크. 가입 없음, 개인정보 수집 0, 브라우저에서만 계산.">
+<link rel="canonical" href="https://ss08089787-netizen.github.io/freelance-tax-check-2027/">
+<meta name="robots" content="index,follow">
+<meta name="author" content="무인 수익창고 3호">
+<meta name="theme-color" content="#f6f5fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0a17" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="3.3% 환급 10초 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 프리랜서 3.3% 환급 계산기 · 알바 종합소득세 환급액 10초 확인">
+<meta property="og:description" content="연 수입만 넣으면 단순경비율·결정세액·기납부 3.3%를 비교해 2027년 5월 신고 때 받을 예상 환급액을 10초에 계산.">
+<meta property="og:url" content="https://ss08089787-netizen.github.io/freelance-tax-check-2027/">
+<meta property="og:image" content="https://ss08089787-netizen.github.io/freelance-tax-check-2027/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 프리랜서 3.3% 환급 계산기 — 연 수입만 넣으면 예상 환급액을 바로">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 프리랜서 3.3% 환급 계산기">
+<meta name="twitter:description" content="연 수입만 넣으면 단순경비율·결정세액·기납부 3.3%를 비교해 예상 환급액을 10초에 계산.">
+<meta name="twitter:image" content="https://ss08089787-netizen.github.io/freelance-tax-check-2027/og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=20261231a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "2027 프리랜서 3.3% 환급 계산기",
+      "alternateName": "알바 종합소득세 환급액 10초 계산기",
+      "url": "https://ss08089787-netizen.github.io/freelance-tax-check-2027/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "description": "3.3% 원천징수된 프리랜서·알바 사업소득의 연간 수입과 업종을 입력하면 단순경비율(또는 기준경비율)·인적공제·표준세액공제·기납부 3.3%를 반영해 2026년 귀속 종합소득세의 예상 환급액 또는 추가납부액을 계산하고, 수입 구간별 기장의무·경비율 방식과 놓치기 쉬운 경비·공제 항목을 체크해 주는 무료 웹 계산기. 개인정보를 수집하지 않으며 모든 계산은 브라우저에서만 실행한다.",
+      "featureList": [
+        "3.3% 원천징수 예상 환급액·추가납부액 계산",
+        "인적용역 업종코드별 단순경비율 프리셋(기본율·초과율)과 기준경비율",
+        "직전 연도 수입에 따른 단순경비율·기준경비율 자동 판정",
+        "인적공제·기타 소득공제·표준세액공제 반영",
+        "수입 구간별 기장의무·간편장부 체크와 놓치기 쉬운 경비 항목",
+        "결과 복사·저장"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "프리랜서 3.3% 환급은 왜 생기나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "3.3%는 수입 전액에 대해 미리 떼어 낸 세금(소득세 3% + 지방소득세 0.3%)입니다. 2027년 5월 종합소득세 신고 때 필요경비(단순경비율 등)와 소득공제를 뺀 실제 결정세액과 비교해서, 미리 낸 세금이 더 많으면 차액을 환급받고 적으면 추가 납부합니다. 소득이 낮거나 경비율이 높을수록 환급 가능성이 커집니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2026년 귀속 종합소득세 신고 기한은 언제인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2027년 5월 1일부터 5월 31일까지입니다(소득세법 제70조). 성실신고확인 대상 사업자는 6월 30일까지입니다. 3.3% 원천징수된 사업소득도 신고 대상이고, 기한 안에 신고하지 않으면 환급금도 받을 수 없습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "단순경비율은 누가 쓸 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "인적용역(업종코드 940***)은 직전 연도(2025년) 수입금액이 3,600만 원 미만이고 2026년 수입이 7,500만 원 미만이면 단순경비율을 쓸 수 있습니다. 2026년에 새로 시작한 사업자는 2026년 수입이 7,500만 원 미만이면 됩니다. 전문·과학·기술 서비스업 등은 직전 연도 2,400만 원 미만이 기준이고, 변호사·세무사 같은 전문직은 단순경비율 대상에서 빠집니다(소득세법 시행령 제143조)." }
+        },
+        {
+          "@type": "Question",
+          "name": "단순경비율은 어떻게 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "소득금액 = 수입금액 − 수입금액 × 단순경비율입니다. 인적용역(940***)은 2025년 귀속 고시 기준으로 수입 4,000만 원까지는 기본율, 4,000만 원을 넘는 부분은 초과율을 적용합니다. 예를 들어 소프트웨어프리랜서(940926)는 64.4%(초과분 50.2%), 컴퓨터프로그래머(940909)는 64.1%(초과분 49.7%)입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "단순경비율을 못 쓰면 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "기준경비율이나 장부(복식부기·간편장부)로 신고합니다. 기준경비율은 수입에서 매입비용·사업용 자산 임차료·종업원 급여 같은 주요경비(증빙)를 먼저 빼고, 남은 금액에 기준경비율을 곱한 금액을 더해 소득금액을 추정합니다. 단순경비율 소득금액의 2.8배(복식부기 의무자는 3.4배)를 넘지 않는 범위에서 작은 금액을 적용합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2027년에도 원천징수는 3.3%인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 2027년 1월 1일 이후 지급분부터 인적용역 사업소득의 원천징수세율이 소득세 2% + 지방소득세 0.2% = 2.2%로 낮아집니다(법률 제22151호, 2026.12.22 공포). 보험모집인·방문판매원·음료품 배달원·의료보건 용역은 3.3%가 유지됩니다. 2026년에 받은 대금은 3.3% 기준입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2026년 귀속 종합소득세 세율은 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "과세표준 1,400만 원 이하 6%, 5,000만 원 이하 15%, 8,800만 원 이하 24%, 1억 5,000만 원 이하 35%, 3억 원 이하 38%, 5억 원 이하 40%, 10억 원 이하 42%, 10억 원 초과 45%의 초과누진세율입니다(소득세법 제55조). 지방소득세는 결정세액의 10%를 따로 냅니다. 2027년 소득분부터 하위 두 구간을 올리는 방안이 2026년 12월 29일 발표됐지만, 2026년 귀속에는 현행 구간이 적용됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "표준세액공제 7만 원은 누구나 받나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "근로소득이 없는 거주자로서 자녀세액공제·연금계좌 세액공제 등 다른 세액공제를 받지 않으면 종합소득산출세액에서 7만 원(성실사업자는 12만 원)을 공제합니다(소득세법 제59조의4). 다른 세액공제가 있으면 그 금액을 적용합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "이 계산기의 경비율은 어느 연도 기준인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 31일 현재 최신 공식 고시인 2025년 귀속 경비율 고시(국세청고시 제2026-14호, 2026.3.30.)의 비율을 적용한 추정입니다. 2026년 귀속 경비율 고시는 2027년 3월경 발표될 예정이라, 실제 신고 때는 홈택스에서 2026년 귀속 고시율을 꼭 확인하세요." }
+        },
+        {
+          "@type": "Question",
+          "name": "3.3% 뗀 알바와 일용직 알바는 뭐가 다른가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "3.3%를 뗀 사업소득(인적용역)은 2027년 5월 종합소득세 신고로 세금을 정산합니다. 반면 일용근로소득은 고용주가 지급할 때 원천징수로 과세를 마치는 분리과세 소득이라 5월 종합소득세 신고 대상이 아닙니다. 급여명세서에 일용근로로 표시돼 있으면 이 계산기 대상이 아닙니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="3.3% 환급 10초 계산기 맨 위로">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span class="brand-name">3.3% 환급 10초<span class="brand-tag">계산기</span></span>
+    </a>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="다크 모드로 바꾸기" title="다크/라이트 모드">
+      <svg class="ic ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="ic ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero wrap">
+    <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>2026년 귀속 · 2027년 5월 종합소득세 신고 · 프리랜서·알바용</p>
+    <h1>프리랜서·알바 3.3%<br><span class="grad">환급 10초 계산기</span></h1>
+    <p class="lead">연 수입만 넣으면 <strong>단순경비율 필요경비</strong>·<strong>결정세액</strong>·<strong>기납부 3.3%</strong>를 비교해 <strong>예상 환급액</strong>을 바로 계산해요. 2027년 5월 신고 때 놓치기 쉬운 공제·경비도 함께 체크.</p>
+    <ul class="trust" aria-label="이용 안내">
+      <li>가입 없음</li>
+      <li>개인정보 수집 0</li>
+      <li>브라우저에서만 계산</li>
+      <li>평생 무료</li>
+    </ul>
+  </section>
+
+  <div class="wrap">
+
+    <div class="tabs" role="tablist" aria-label="계산 도구 선택">
+      <button class="tab is-active" role="tab" id="tab-calc" aria-selected="true" aria-controls="panel-calc" type="button"><span class="tab-no" aria-hidden="true">1</span>3.3% 환급 계산기</button>
+      <button class="tab" role="tab" id="tab-check" aria-selected="false" aria-controls="panel-check" tabindex="-1" type="button"><span class="tab-no" aria-hidden="true">2</span>수입 구간·경비 체크</button>
+    </div>
+
+    <!-- ============ PANEL 1 : 3.3% 환급 계산기 ============ -->
+    <section class="panel" id="panel-calc" role="tabpanel" aria-labelledby="tab-calc">
+      <div class="grid">
+        <form class="card inputs" id="calcForm" novalidate autocomplete="off">
+          <div class="field">
+            <label for="revenue">연간 수입 <span class="unit">3.3% 떼기 전 · 세전</span></label>
+            <div class="amount-input">
+              <input id="revenue" name="revenue" type="text" inputmode="numeric" autocomplete="off" placeholder="예: 30,000,000" aria-describedby="revenueHelp">
+              <span class="suffix" aria-hidden="true">원</span>
+            </div>
+            <div class="chips" role="group" aria-label="빠른 금액 넣기">
+              <button type="button" class="chip" data-target="revenue" data-value="12000000">1,200만</button>
+              <button type="button" class="chip" data-target="revenue" data-value="20000000">2,000만</button>
+              <button type="button" class="chip" data-target="revenue" data-value="30000000">3,000만</button>
+              <button type="button" class="chip" data-target="revenue" data-value="50000000">5,000만</button>
+              <button type="button" class="chip" data-target="revenue" data-value="75000000">7,500만</button>
+            </div>
+            <p class="help" id="revenueHelp">2026년에 사업소득(3.3% 원천징수)으로 받은 1년 총액. 여러 곳에서 받았으면 합계로 넣으세요.</p>
+          </div>
+
+          <div class="field">
+            <label for="preset">업종·단순경비율 프리셋 <span class="unit">2025년 귀속 고시 기준</span></label>
+            <div class="select-wrap">
+              <select id="preset" name="preset">
+                <option value="it" selected>IT/개발 — 소프트웨어프리랜서 (940926 · 단순 64.4%)</option>
+                <option value="design">디자인 — 시각디자인 (749910 · 단순 78.8%)</option>
+                <option value="writer">작가 (940100 · 단순 58.7%)</option>
+                <option value="instructor">강사 — 학원강사·과외 (940903 · 단순 61.7%)</option>
+                <option value="afterschool">방과후 강사 (940925 · 단순 69.3%)</option>
+                <option value="delivery">배달·라이더 — 퀵서비스배달원 (940918 · 단순 79.4%)</option>
+                <option value="helper">일반 알바 — 행사도우미 (940916 · 단순 69.8%)</option>
+                <option value="general">일반 프리랜서 — 기타 인적용역 (940909 · 단순 64.1%)</option>
+                <option value="creator">1인 미디어·유튜버 (940306 · 단순 64.1%)</option>
+              </select>
+            </div>
+            <p class="help">실제 업종코드가 다르면 홈택스의 ‘기준·단순경비율 조회’에서 내 코드를 확인하세요. 주요 코드는 아래 표에 정리했어요.</p>
+          </div>
+
+          <div class="field">
+            <label for="prior">직전 연도(2025년) 수입 <span class="opt">단순경비율 판정</span></label>
+            <div class="amount-input">
+              <input id="prior" name="prior" type="text" inputmode="numeric" autocomplete="off" placeholder="예: 25,000,000" aria-describedby="priorHelp">
+              <span class="suffix" aria-hidden="true">원</span>
+            </div>
+            <ul class="checks checks-single">
+              <li><label class="check"><input type="checkbox" id="isNew" name="isNew"><span><strong>2026년에 처음 시작한 신규 사업자예요</strong> <small>신규면 직전 연도 수입 없이 올해 수입 7,500만 원 미만일 때 단순경비율을 쓸 수 있어요.</small></span></label></li>
+            </ul>
+            <p class="help" id="priorHelp">인적용역은 직전 연도 3,600만 원 미만, 일반 서비스업은 2,400만 원 미만이어야 단순경비율 대상이에요. 모르면 비워 두세요(0원으로 가정).</p>
+          </div>
+
+          <div class="field">
+            <label for="major">주요경비 증빙 <span class="opt">선택 · 기준경비율일 때</span></label>
+            <div class="amount-input">
+              <input id="major" name="major" type="text" inputmode="numeric" autocomplete="off" placeholder="예: 3,000,000" aria-describedby="majorHelp">
+              <span class="suffix" aria-hidden="true">원</span>
+            </div>
+            <p class="help" id="majorHelp">매입비용·사업용 자산 임차료·종업원 급여·임금·퇴직급여. 단순경비율 대상이면 반영되지 않아요.</p>
+          </div>
+
+          <div class="field">
+            <label for="dependents">기본공제 인원 <span class="unit">본인 포함</span></label>
+            <select id="dependents" name="dependents">
+              <option value="1" selected>1명 — 본인만 (150만 원)</option>
+              <option value="2">2명 — 본인 + 1명 (300만 원)</option>
+              <option value="3">3명 — 본인 + 2명 (450만 원)</option>
+              <option value="4">4명 — 본인 + 3명 (600만 원)</option>
+              <option value="5">5명 — 본인 + 4명 (750만 원)</option>
+              <option value="6">6명 — 본인 + 5명 (900만 원)</option>
+            </select>
+            <p class="help">1인당 150만 원. 부양가족은 연 소득금액 100만 원 이하(근로소득만 있으면 총급여 500만 원 이하)와 나이 요건을 충족해야 해요(2026년 귀속 기준).</p>
+          </div>
+
+          <div class="mini-grid">
+            <div class="field">
+              <label for="otherDeduction">기타 소득공제 <span class="opt">선택</span></label>
+              <div class="amount-input">
+                <input id="otherDeduction" name="otherDeduction" type="text" inputmode="numeric" autocomplete="off" placeholder="국민연금 등">
+                <span class="suffix" aria-hidden="true">원</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="otherTaxCredit">기타 세액공제 <span class="opt">선택</span></label>
+              <div class="amount-input">
+                <input id="otherTaxCredit" name="otherTaxCredit" type="text" inputmode="numeric" autocomplete="off" placeholder="자녀세액공제 등">
+                <span class="suffix" aria-hidden="true">원</span>
+              </div>
+            </div>
+          </div>
+          <p class="help">기타 소득공제에는 국민연금 보험료(지역가입자)·노란우산공제 등을 넣으세요. 기타 세액공제를 입력하면 표준세액공제 7만 원 대신 그 금액을 적용해요.</p>
+
+          <div class="field mt-18">
+            <label for="prepaid">실제 기납부 세액 <span class="opt">선택 · 비우면 수입 × 3.3%</span></label>
+            <div class="amount-input">
+              <input id="prepaid" name="prepaid" type="text" inputmode="numeric" autocomplete="off" placeholder="비우면 자동으로 3.3%">
+              <span class="suffix" aria-hidden="true">원</span>
+            </div>
+            <p class="help">원천징수된 소득세 3% + 지방소득세 0.3%의 합계. 일부 수입만 3.3% 떼였다면 실제로 떼인 세액을 넣으세요.</p>
+          </div>
+        </form>
+
+        <aside class="card result" id="calcResult" aria-live="polite">
+          <div class="result-head">
+            <span class="badge badge-idle" id="verdictBadge">입력 대기</span>
+            <span class="year-pill" id="yearPill">2026년 귀속 · 2027년 5월 신고</span>
+          </div>
+          <p class="result-label" id="resultLabel">예상 환급액</p>
+          <p class="result-amount is-idle" id="refundAmount">—</p>
+          <p class="result-sub" id="resultSub">연간 수입을 입력하면 바로 계산돼요.</p>
+
+          <div class="pill-row" id="pillRow" hidden></div>
+
+          <dl class="breakdown" id="breakdown">
+            <div class="row"><dt>연간 수입 (3.3% 떼기 전)</dt><dd id="bRevenue">—</dd></div>
+            <div class="row"><dt id="bExpenseLabel">필요경비 (단순경비율)</dt><dd id="bExpense">—</dd></div>
+            <div class="row row-indent" id="rMajor" hidden><dt>그중 주요경비 증빙</dt><dd id="bMajor">—</dd></div>
+            <div class="row"><dt>소득금액</dt><dd id="bIncome">—</dd></div>
+            <div class="row"><dt id="bDeductLabel">종합소득공제 (기본공제 150만 × 1명)</dt><dd id="bDeduct">—</dd></div>
+            <div class="row"><dt>과세표준</dt><dd id="bTaxable">—</dd></div>
+            <div class="row"><dt id="bGrossLabel">산출세액</dt><dd id="bGross">—</dd></div>
+            <div class="row"><dt id="bCreditLabel">세액공제 (표준세액공제 7만 원)</dt><dd id="bCredit">—</dd></div>
+            <div class="row"><dt>결정세액 (소득세)</dt><dd id="bDecided">—</dd></div>
+            <div class="row"><dt>지방소득세 (결정세액 × 10%)</dt><dd id="bLocal">—</dd></div>
+            <div class="row row-sub"><dt>총 결정세액 (소득세 + 지방세)</dt><dd id="bTotal">—</dd></div>
+            <div class="row row-sub"><dt id="bPrepaidLabel">기납부 3.3% (소득세 3% + 지방세 0.3%)</dt><dd id="bPrepaid">—</dd></div>
+            <div class="row row-total"><dt id="bFinalLabel">예상 환급액</dt><dd id="bFinal">—</dd></div>
+          </dl>
+
+          <div class="hintbox" id="calcHint" hidden></div>
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="copyBtn">결과 복사해서 카카오톡·메모장에 저장</button>
+          </div>
+          <p class="copy-msg" id="copyMsg" role="status" aria-live="polite"></p>
+          <p class="disclaimer">참고용 추정이에요. 세무 자문이 아니며, 실제 신고는 국세청 홈택스·세무사 등 전문가와 확인하세요. 2026년 귀속 경비율 고시는 2027년 3월경 발표 예정이라 이 계산기는 2025년 귀속 고시(국세청고시 제2026-14호) 기준으로 계산해요. 입력한 숫자는 서버로 보내지 않고 브라우저에서만 계산해요.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PANEL 2 : 수입 구간·경비 체크 ============ -->
+    <section class="panel" id="panel-check" role="tabpanel" aria-labelledby="tab-check" hidden>
+      <div class="grid">
+        <form class="card inputs" id="checkForm" novalidate autocomplete="off">
+          <h2 class="card-title">내 수입 구간 진단 <span class="opt">직전 연도·올해 수입으로 판정</span></h2>
+
+          <div class="field">
+            <label for="chkGroup">업종군 <span class="unit">경비율 기준</span></label>
+            <div class="select-wrap">
+              <select id="chkGroup" name="chkGroup">
+                <option value="human" selected>인적용역 프리랜서 — IT·디자인·작가·강사·배달·알바 (940***)</option>
+                <option value="service">일반 서비스업 — 시각디자인·교육·예술·스포츠 등</option>
+              </select>
+            </div>
+            <p class="help">인적용역은 직전 연도 3,600만 원 미만, 일반 서비스업은 2,400만 원 미만이면 단순경비율을 쓸 수 있어요.</p>
+          </div>
+
+          <div class="field">
+            <label for="chkRevenue">올해(2026년) 수입 <span class="unit">3.3% 떼기 전</span></label>
+            <div class="amount-input">
+              <input id="chkRevenue" name="chkRevenue" type="text" inputmode="numeric" autocomplete="off" placeholder="예: 30,000,000">
+              <span class="suffix" aria-hidden="true">원</span>
+            </div>
+            <div class="chips" role="group" aria-label="빠른 금액 넣기">
+              <button type="button" class="chip" data-target="chkRevenue" data-value="20000000">2,000만</button>
+              <button type="button" class="chip" data-target="chkRevenue" data-value="36000000">3,600만</button>
+              <button type="button" class="chip" data-target="chkRevenue" data-value="50000000">5,000만</button>
+              <button type="button" class="chip" data-target="chkRevenue" data-value="75000000">7,500만</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="chkPrior">직전 연도(2025년) 수입 <span class="opt">계속사업자</span></label>
+            <div class="amount-input">
+              <input id="chkPrior" name="chkPrior" type="text" inputmode="numeric" autocomplete="off" placeholder="예: 25,000,000">
+              <span class="suffix" aria-hidden="true">원</span>
+            </div>
+            <ul class="checks checks-single">
+              <li><label class="check"><input type="checkbox" id="isNew2" name="isNew2"><span><strong>2026년에 새로 시작한 신규 사업자예요</strong> <small>신규 사업자는 직전 연도 수입을 보지 않아요. 올해 수입 7,500만 원 미만이면 단순경비율 대상.</small></span></label></li>
+            </ul>
+            <p class="help">단순경비율·기장의무는 직전 연도 수입금액으로 정해요(소득세법 시행령 제143조·제208조).</p>
+          </div>
+
+          <h2 class="card-title card-title-gap">놓치기 쉬운 항목 체크 <span class="opt">이미 하고 있는 항목만</span></h2>
+          <ul class="checks">
+            <li><label class="check"><input type="checkbox" name="ck" value="k1"><span><strong>3.3% 떼인 수입도 5월 종합소득세 신고 대상</strong>으로 알고 있다 <small>2027년 5월 1일~31일 신고해야 차액을 환급받아요. 신고하지 않으면 환급금도 없어요.</small></span></label></li>
+            <li><label class="check"><input type="checkbox" name="ck" value="k2"><span><strong>직전 연도(2025년) 수입</strong>으로 단순경비율 대상을 확인했다 <small>인적용역 3,600만 원 미만, 일반 서비스 2,400만 원 미만. 신규는 올해 7,500만 원 미만.</small></span></label></li>
+            <li><label class="check"><input type="checkbox" name="ck" value="k3"><span><strong>노란우산공제</strong>에 가입해 소득공제를 챙겼다 <small>사업소득금액 4,000만 원 이하 연 500만 원, 4,000만~1억 300만 원, 1억 초과 200만 원 한도.</small></span></label></li>
+            <li><label class="check"><input type="checkbox" name="ck" value="k4"><span><strong>국민연금 보험료</strong>(지역가입자 등) 전액 소득공제를 반영했다 <small>사업소득만 있으면 지역가입자로 낸 국민연금 보험료가 소득공제 대상이에요.</small></span></label></li>
+            <li><label class="check"><input type="checkbox" name="ck" value="k5"><span><strong>사업용 카드·계좌</strong>로 결제하고 경비 증빙을 모았다 <small>세금계산서·카드전표·현금영수증. 사업과 무관한 개인 경비는 안 돼요.</small></span></label></li>
+            <li><label class="check"><input type="checkbox" name="ck" value="k6"><span><strong>주요경비(매입·임차료·인건비) 증빙</strong>을 따로 정리했다 <small>기준경비율 대상이면 이 증빙만큼 소득금액이 줄어요.</small></span></label></li>
+            <li><label class="check"><input type="checkbox" name="ck" value="k7"><span><strong>간편장부</strong>를 작성했다 <small>대상자인데 장부가 없으면 산출세액의 20% 가산세. 직전 연도 수입 4,800만 원 미만(소규모사업자) 등은 예외.</small></span></label></li>
+            <li><label class="check"><input type="checkbox" name="ck" value="k8"><span><strong>부양가족 기본공제 요건</strong>을 확인했다 <small>1인 150만 원. 연 소득금액 100만 원 이하(근로소득만 있으면 총급여 500만 원 이하)와 나이 요건 충족.</small></span></label></li>
+            <li><label class="check"><input type="checkbox" name="ck" value="k9"><span><strong>근로소득·기타소득 등 다른 소득</strong>과 합산해 세율 구간이 올라가는지 확인했다 <small>다른 소득이 있으면 합산 과세로 추가 납부가 생길 수 있어요.</small></span></label></li>
+          </ul>
+        </form>
+
+        <aside class="card result" id="checkResult" aria-live="polite">
+          <div class="result-head">
+            <span class="badge badge-idle" id="checkBadge">입력 대기</span>
+            <span class="year-pill">2026년 귀속</span>
+          </div>
+          <div class="score-wrap">
+            <div class="score-ring" id="scoreRing" style="--p:0">
+              <div class="score-inner"><span id="scoreNum">—</span><small>점</small></div>
+            </div>
+            <div class="score-text">
+              <p class="result-label">절세 준비도</p>
+              <p class="score-title" id="checkTitle">수입을 넣으면 구간 판정이 시작돼요</p>
+              <p class="score-sub" id="checkSub">올해·직전 연도 수입과 업종군으로 단순경비율·기장의무를 판정해요.</p>
+              <p class="score-comp" id="checkComp"></p>
+            </div>
+          </div>
+
+          <div class="verdict-banner" id="checkBanner" hidden></div>
+
+          <dl class="breakdown" id="checkDiag" hidden>
+            <div class="row"><dt>올해(2026년) 수입</dt><dd id="cRevenue">—</dd></div>
+            <div class="row"><dt>직전 연도(2025년) 수입</dt><dd id="cPrior">—</dd></div>
+            <div class="row"><dt>경비율 방식</dt><dd id="cMethod">—</dd></div>
+            <div class="row"><dt>기장의무</dt><dd id="cBook">—</dd></div>
+            <div class="row"><dt>단순경비율 기준</dt><dd id="cLimit">—</dd></div>
+          </dl>
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="sendToCalc" hidden>이 수입으로 탭 1에서 환급 계산하기</button>
+          </div>
+
+          <div class="risk-block">
+            <p class="risk-head">놓치기 쉬운 항목 <span class="risk-count" id="riskCount"></span></p>
+            <ul class="risk-list" id="riskList">
+              <li class="risk-empty">수입을 넣거나 체크리스트를 확인하면 항목이 여기에 표시돼요.</li>
+            </ul>
+          </div>
+
+          <p class="disclaimer">참고용 안내예요. 세무 자문이 아니며, 실제 신고는 국세청 홈택스·세무사 등 전문가와 확인하세요. 기준: 소득세법 시행령 제143조·제208조, 국세청고시 제2026-14호(2025년 귀속 경비율).</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="cta" aria-labelledby="ctaTitle">
+      <div class="cta-head">
+        <h2 id="ctaTitle">환급 계산은 계속 무료예요. 신고 숫자를 정리해야 할 때만</h2>
+        <p>계산기는 계속 무료예요. 매출·세금 숫자를 장부·대조표로 남겨야 할 때만 아래 유료 상품을 보세요.</p>
+      </div>
+      <div class="cta-grid">
+        <article class="cta-card">
+          <p class="cta-tag">크몽 엑셀 템플릿 · 11,000원</p>
+          <h3>간이과세자 부가세 장부 엑셀</h3>
+          <p class="cta-desc">매출·마진·부가세·정산 미수금 자동 계산 엑셀 1개 파일. 구매 시 자동 발송, 세무 신고 대행 아님.</p>
+          <ul class="cta-points">
+            <li>매출·매입·카드발행 금액을 넣으면 부가세 자동 계산</li>
+            <li>정산 미수금까지 한 파일에서 확인</li>
+          </ul>
+          <a class="btn btn-outline" href="https://kmong.com/gig/1019958" target="_blank" rel="noopener">크몽에서 보기 <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="cta-card">
+          <p class="cta-tag">크몽 대조 서비스 · 10,000원부터</p>
+          <h3>매출 정산 대조 엑셀: 불일치 찾기</h3>
+          <p class="cta-desc">결제 전 숫자 3개만 메시지로 보내면, 주문표·정산서·통장 각 앞 10줄을 3중 대조해 확인 필요한 목록 1장과 데모 파일을 드려요.</p>
+          <ul class="cta-points">
+            <li>정산금과 매출이 왜 다른지 항목별로 확인</li>
+            <li>입문 10,000원 — 앞 10줄 샘플 대조 체험</li>
+          </ul>
+          <a class="btn btn-outline" href="https://kmong.com/gig/992409" target="_blank" rel="noopener">크몽에서 보기 <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <p class="cta-note">위 상품은 이 계산기를 운영하는 셀러가 크몽에 판매 중인 유료 상품이에요. 계산기 이용과 무관하게 자유롭게 결정하세요.</p>
+    </section>
+
+    <!-- ============ 자매 계산기 상호 링크 ============ -->
+    <div class="crosslink-grid" aria-label="자매 계산기">
+      <section class="crosslink" aria-labelledby="crossVatTitle">
+        <div class="cl-text">
+          <p class="cl-tag">무인 수익창고 1호 · 자매 계산기</p>
+          <h2 id="crossVatTitle">스마트스토어·쿠팡 매출이 있다면?</h2>
+          <p>연 매출만 넣으면 2027년 간이과세자 부가세 납부면제(4,800만 원)와 예상 납부액을 10초에 계산해요.</p>
+        </div>
+        <a class="btn btn-outline" href="https://ss08089787-netizen.github.io/vat-check-2027/">간이과세자 부가세 10초 계산기 <span aria-hidden="true">→</span></a>
+      </section>
+      <section class="crosslink" aria-labelledby="crossSalaryTitle">
+        <div class="cl-text">
+          <p class="cl-tag">무인 수익창고 2호 · 자매 계산기</p>
+          <h2 id="crossSalaryTitle">월급·퇴직금이 궁금하다면?</h2>
+          <p>2027년 4대보험 요율(국민연금 10%)과 최저임금 10,700원을 반영한 실수령액·퇴직금을 10초에 계산해요.</p>
+        </div>
+        <a class="btn btn-outline" href="https://ss08089787-netizen.github.io/salary-check-2027/">2027 연봉·퇴직금 10초 계산기 <span aria-hidden="true">→</span></a>
+      </section>
+    </div>
+
+    <!-- ============ 기준 & FAQ ============ -->
+    <section class="guide" aria-labelledby="guideTitle">
+      <h2 class="section-title" id="guideTitle">2027년 5월 신고, 3줄로 먼저 알기</h2>
+      <div class="stats">
+        <div class="stat">
+          <p class="stat-num">3.3%</p>
+          <p class="stat-label">원천징수 = 미리 낸 세금</p>
+          <p class="stat-desc">소득세 3% + 지방소득세 0.3%. 2027년 5월 종합소득세 신고 때 실제 결정세액과 비교해 <strong>차액을 환급받거나 추가 납부</strong>해요.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">3,600만 원</p>
+          <p class="stat-label">인적용역 단순경비율 기준</p>
+          <p class="stat-desc">직전 연도(2025년) 수입이 이 금액 <strong>미만</strong>이고 올해 수입도 7,500만 원 미만이면 단순경비율 대상. 신규 사업자는 올해 7,500만 원 미만이면 돼요.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">2027. 5. 31</p>
+          <p class="stat-label">종합소득세 신고·납부 마감</p>
+          <p class="stat-desc">2026년 귀속 신고 기간은 <strong>2027년 5월 1일~31일</strong>. 3.3% 떼인 수입도 신고해야 환급금을 받을 수 있어요.</p>
+        </div>
+      </div>
+
+      <div class="card table-card">
+        <h3 class="table-title">인적용역 주요 업종코드 경비율 (2025년 귀속 고시 · 국세청고시 제2026-14호)</h3>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">업종코드</th><th scope="col">업종명</th><th scope="col">단순경비율<br>(4,000만 원 이하)</th><th scope="col">초과율<br>(4,000만 원 초과분)</th><th scope="col">기준경비율</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>940926</td><td>소프트웨어프리랜서 <small>IT/개발</small></td><td>64.4%</td><td>50.2%</td><td>20.9%</td></tr>
+              <tr><td>940909</td><td>컴퓨터프로그래머·기타 인적용역 <small>일반 프리랜서·알바</small></td><td>64.1%</td><td>49.7%</td><td>17.4%</td></tr>
+              <tr><td>749910</td><td>시각디자인 <small>일반 서비스업 · 초과율 없음</small></td><td>78.8%</td><td>—</td><td>19.1%</td></tr>
+              <tr><td>940100</td><td>작가</td><td>58.7%</td><td>42.2%</td><td>7.2%</td></tr>
+              <tr><td>940903</td><td>재단사·학원강사·과외교습자</td><td>61.7%</td><td>46.4%</td><td>15.4%</td></tr>
+              <tr><td>940925</td><td>방과후강사</td><td>69.3%</td><td>57.0%</td><td>19.3%</td></tr>
+              <tr><td>940918</td><td>퀵서비스배달원 <small>배달·라이더</small></td><td>79.4%</td><td>71.2%</td><td>19.8%</td></tr>
+              <tr><td>940916</td><td>행사도우미 <small>일반 알바</small></td><td>69.8%</td><td>57.7%</td><td>15.5%</td></tr>
+              <tr><td>940306</td><td>1인미디어콘텐츠창작자 <small>유튜버·크리에이터</small></td><td>64.1%</td><td>49.7%</td><td>12.1%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">· 인적용역(940***)은 수입 4,000만 원 이하분에 기본율, 초과분에 초과율을 적용해요(고시 제4조). 일반 업종(749910)은 초과율 없이 전액 단순경비율을 곱해요.<br>· 2026년 귀속 경비율 고시는 2027년 3월경 발표 예정이라, 이 페이지는 2026년 12월 31일 현재 최신 고시인 2025년 귀속 경비율을 적용한 <strong>추정</strong>이에요. 실제 신고 때는 홈택스에서 2026년 귀속 고시율을 확인하세요.<br>· 단순경비율 기준: 인적용역은 직전 연도 3,600만 원 미만(신규는 올해 7,500만 원 미만), 일반 서비스업은 직전 연도 2,400만 원 미만(올해 7,500만 원 미만). 전문직(변호사·세무사 등)은 단순경비율 대상에서 빠져요.</p>
+      </div>
+
+      <div class="card table-card">
+        <h3 class="table-title">2026년 귀속 종합소득세 세율표 (2027년 5월 신고 · 소득세법 제55조)</h3>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">과세표준</th><th scope="col">세율</th><th scope="col">누진공제</th><th scope="col">산출세액</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1,400만 원 이하</td><td>6%</td><td>0원</td><td>과세표준 × 6%</td></tr>
+              <tr><td>1,400만 원 초과 ~ 5,000만 원 이하</td><td>15%</td><td>126만 원</td><td>과세표준 × 15% − 126만 원</td></tr>
+              <tr><td>5,000만 원 초과 ~ 8,800만 원 이하</td><td>24%</td><td>576만 원</td><td>과세표준 × 24% − 576만 원</td></tr>
+              <tr><td>8,800만 원 초과 ~ 1억 5,000만 원 이하</td><td>35%</td><td>1,544만 원</td><td>과세표준 × 35% − 1,544만 원</td></tr>
+              <tr><td>1억 5,000만 원 초과 ~ 3억 원 이하</td><td>38%</td><td>1,994만 원</td><td>과세표준 × 38% − 1,994만 원</td></tr>
+              <tr><td>3억 원 초과 ~ 5억 원 이하</td><td>40%</td><td>2,594만 원</td><td>과세표준 × 40% − 2,594만 원</td></tr>
+              <tr><td>5억 원 초과 ~ 10억 원 이하</td><td>42%</td><td>3,594만 원</td><td>과세표준 × 42% − 3,594만 원</td></tr>
+              <tr><td>10억 원 초과</td><td>45%</td><td>6,594만 원</td><td>과세표준 × 45% − 6,594만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">· 지방소득세는 결정세액의 10%를 따로 내요(지방세법 제92조).<br>· 2027년 소득분부터 하위 두 과표 구간을 1,500만 원·5,300만 원으로 올리는 방안이 2026년 12월 29일 정부에서 발표됐지만, 법 개정 전이라 2026년 귀속에는 현행 구간(1,400만·5,000만 원)이 적용돼요.<br>· 2027년 1월 1일 이후 지급분부터 인적용역 원천징수세율은 소득세 2% + 지방소득세 0.2% = 2.2%로 낮아져요(법률 제22151호). 보험모집인·방문판매원·음료품 배달원·의료보건 용역은 3.3% 유지.</p>
+      </div>
+
+      <h2 class="section-title" id="faqTitle">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>프리랜서 3.3% 환급은 왜 생기나요?</summary>
+          <p><strong>3.3%는 수입 전액에 대해 미리 떼어 낸 세금</strong>(소득세 3% + 지방소득세 0.3%)이에요. 2027년 5월 종합소득세 신고 때 필요경비(단순경비율 등)와 소득공제를 뺀 실제 결정세액과 비교해서, 미리 낸 세금이 더 많으면 차액을 환급받고 적으면 추가 납부해요. 소득이 낮거나 경비율이 높을수록 환급 가능성이 커져요.</p>
+        </details>
+        <details>
+          <summary>2026년 귀속 종합소득세 신고 기한은 언제인가요?</summary>
+          <p>2027년 <strong>5월 1일부터 5월 31일까지</strong>예요(소득세법 제70조). 성실신고확인 대상 사업자는 6월 30일까지예요. 3.3% 원천징수된 사업소득도 신고 대상이고, 기한 안에 신고하지 않으면 환급금도 받을 수 없어요.</p>
+        </details>
+        <details>
+          <summary>단순경비율은 누가 쓸 수 있나요?</summary>
+          <p>인적용역(업종코드 940***)은 <strong>직전 연도(2025년) 수입금액이 3,600만 원 미만</strong>이고 2026년 수입이 7,500만 원 미만이면 단순경비율을 쓸 수 있어요. 2026년에 새로 시작한 사업자는 2026년 수입이 7,500만 원 미만이면 돼요. 전문·과학·기술 서비스업 등은 직전 연도 2,400만 원 미만이 기준이고, 변호사·세무사 같은 전문직은 단순경비율 대상에서 빠져요(소득세법 시행령 제143조).</p>
+        </details>
+        <details>
+          <summary>단순경비율은 어떻게 계산하나요?</summary>
+          <p><strong>소득금액 = 수입금액 − 수입금액 × 단순경비율</strong>이에요. 인적용역(940***)은 2025년 귀속 고시 기준으로 수입 4,000만 원까지는 기본율, 4,000만 원을 넘는 부분은 초과율을 적용해요. 예를 들어 소프트웨어프리랜서(940926)는 64.4%(초과분 50.2%), 컴퓨터프로그래머(940909)는 64.1%(초과분 49.7%)예요.</p>
+        </details>
+        <details>
+          <summary>단순경비율을 못 쓰면 어떻게 되나요?</summary>
+          <p>기준경비율이나 장부(복식부기·간편장부)로 신고해요. 기준경비율은 수입에서 <strong>매입비용·사업용 자산 임차료·종업원 급여</strong> 같은 주요경비(증빙)를 먼저 빼고, 남은 금액에 기준경비율을 곱한 금액을 더해 소득금액을 추정해요. 단순경비율 소득금액의 <strong>2.8배</strong>(복식부기 의무자는 3.4배)를 넘지 않는 범위에서 작은 금액을 적용해요.</p>
+        </details>
+        <details>
+          <summary>2027년에도 원천징수는 3.3%인가요?</summary>
+          <p>아니에요. 2027년 1월 1일 이후 지급분부터 인적용역 사업소득의 원천징수세율이 <strong>소득세 2% + 지방소득세 0.2% = 2.2%</strong>로 낮아져요(법률 제22151호, 2026.12.22 공포). 보험모집인·방문판매원·음료품 배달원·의료보건 용역은 3.3%가 유지돼요. 2026년에 받은 대금은 3.3% 기준이에요.</p>
+        </details>
+        <details>
+          <summary>2026년 귀속 종합소득세 세율은 어떻게 되나요?</summary>
+          <p>과세표준 1,400만 원 이하 6%, 5,000만 원 이하 15%, 8,800만 원 이하 24%, 1억 5,000만 원 이하 35%, 3억 원 이하 38%, 5억 원 이하 40%, 10억 원 이하 42%, 10억 원 초과 45%의 초과누진세율이에요(소득세법 제55조). 지방소득세는 결정세액의 10%를 따로 내요. 2027년 소득분부터 하위 두 구간을 올리는 방안이 2026년 12월 29일 발표됐지만, 2026년 귀속에는 현행 구간이 적용돼요.</p>
+        </details>
+        <details>
+          <summary>표준세액공제 7만 원은 누구나 받나요?</summary>
+          <p>근로소득이 없는 거주자로서 자녀세액공제·연금계좌 세액공제 등 다른 세액공제를 받지 않으면 종합소득산출세액에서 <strong>7만 원</strong>(성실사업자는 12만 원)을 공제해요(소득세법 제59조의4). 다른 세액공제가 있으면 그 금액을 적용해요.</p>
+        </details>
+        <details>
+          <summary>이 계산기의 경비율은 어느 연도 기준인가요?</summary>
+          <p>2026년 12월 31일 현재 최신 공식 고시인 <strong>2025년 귀속 경비율 고시</strong>(국세청고시 제2026-14호, 2026.3.30.)의 비율을 적용한 추정이에요. 2026년 귀속 경비율 고시는 2027년 3월경 발표될 예정이라, 실제 신고 때는 홈택스에서 2026년 귀속 고시율을 꼭 확인하세요.</p>
+        </details>
+        <details>
+          <summary>3.3% 뗀 알바와 일용직 알바는 뭐가 다른가요?</summary>
+          <p>3.3%를 뗀 사업소득(인적용역)은 2027년 5월 종합소득세 신고로 세금을 정산해요. 반면 일용근로소득은 고용주가 지급할 때 원천징수로 과세를 마치는 분리과세 소득이라 5월 종합소득세 신고 대상이 아니에요. 급여명세서에 ‘일용근로’로 표시돼 있으면 이 계산기 대상이 아니에요.</p>
+        </details>
+      </div>
+
+      <div class="card table-card" style="margin-top:22px">
+        <h3 class="table-title">놓치기 쉬운 경비 항목</h3>
+        <div class="expense-grid">
+          <div class="expense-item"><strong>통신비·인터넷</strong><p>업무용 휴대폰·인터넷 요금. 사업용 사용분만 인정돼요.</p><span class="ev-tag">증빙: 카드·현금영수증</span></div>
+          <div class="expense-item"><strong>노트북·모니터·장비</strong><p>사업용 장비. 100만 원 이하 소액은 즉시 경비, 큰 장비는 내용연수에 따라 감가상각.</p><span class="ev-tag">증빙: 세금계산서·카드</span></div>
+          <div class="expense-item"><strong>프로그램 구독료</strong><p>Adobe·Notion·클라우드·AI 도구 등 업무용 구독.</p><span class="ev-tag">증빙: 카드전표·영수증</span></div>
+          <div class="expense-item"><strong>외주·협업 비용</strong><p>디자인·번역·편집·개발을 다른 프리랜서에게 맡긴 비용.</p><span class="ev-tag">증빙: 세금계산서</span></div>
+          <div class="expense-item"><strong>교통비·출장비</strong><p>미팅·촬영·강의 등 업무 관련 이동비. 사적 지출은 제외.</p><span class="ev-tag">증빙: 카드·영수증</span></div>
+          <div class="expense-item"><strong>임차료·공과금</strong><p>사무실·작업실 임차료, 사업용 전기·수도 요금.</p><span class="ev-tag">증빙: 세금계산서·임대차계약</span></div>
+          <div class="expense-item"><strong>세무·회계·법무 자문료</strong><p>세무사 기장·신고 대행비, 계약서 검토 법무비.</p><span class="ev-tag">증빙: 세금계산서</span></div>
+          <div class="expense-item"><strong>홍보·광고비</strong><p>인스타·유튜브 광고, 포트폴리오 사이트·플랫폼 수수료.</p><span class="ev-tag">증빙: 세금계산서·카드</span></div>
+          <div class="expense-item"><strong>교육·도서·세미나</strong><p>업무 능력 향상을 위한 교육비·전문서적·컨퍼런스 참가비.</p><span class="ev-tag">증빙: 카드·영수증</span></div>
+          <div class="expense-item"><strong>사업용 카드·계좌</strong><p>사업 경비는 사업용 카드·계좌로 결제해 개인 경비와 섞이지 않게 하세요.</p><span class="ev-tag">원칙: 사업 관련성 + 증빙</span></div>
+        </div>
+        <p class="table-note">· 경비는 ‘사업과 직접 관련된 지출’이어야 인정돼요. 개인 경비는 넣지 마세요.<br>· 기준경비율 대상이면 주요경비(매입비용·사업용 자산 임차료·종업원 급여·임금·퇴직급여)의 증빙만 소득금액에서 직접 빠져요. 그 밖의 경비는 간편장부에 적어 복식부기·간편장부로 신고할 때 반영돼요.</p>
+      </div>
+
+      <div class="card table-card">
+        <h3 class="table-title">근거 자료</h3>
+        <ul class="src-list">
+          <li>소득세법 제55조(세율), 제59조의4(세액공제), 제70조(종합소득과세표준 확정신고), 제129조(원천징수세율) — 국가법령정보센터(시행 2027.1.1. 법률 제22151호)</li>
+          <li>소득세법 시행령 제143조(추계결정·경정), 제208조(기장의무) — 국가법령정보센터</li>
+          <li>지방세법 제92조(개인지방소득세), 지방세특례제한법 제97조의4 — 국가법령정보센터</li>
+          <li>국세청고시 제2026-14호 「2025년 귀속 경비율 고시」(2026.3.30.) — 국세청</li>
+          <li>국세청 「간편장부 안내 — 기장의무와 추계신고시 적용할 경비율 판단기준」 — nts.go.kr</li>
+          <li>법률 제22151호 소득세법 일부개정(2026.12.22. 공포, 2027.1.1. 시행) — 2027년 지급분부터 인적용역 원천징수 2%(지방세 포함 2.2%)</li>
+        </ul>
+        <p class="table-note">2026년 12월 31일 확인 기준. 2026년 귀속 경비율 고시는 2027년 3월경 발표 예정이며, 이 페이지의 계산은 2025년 귀속 고시율을 적용한 추정이에요.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="foot-brand"><span class="brand-mark small" aria-hidden="true">₩</span>3.3% 환급 10초 계산기 <span class="foot-sep">·</span> 무인 수익창고 3호</p>
+    <p>근거: 소득세법 제55조·제59조의4·제70조·제129조, 같은 법 시행령 제143조·제208조, 지방세법 제92조, 지방세특례제한법 제97조의4, 국세청고시 제2026-14호(2025년 귀속 경비율 고시), 법률 제22151호 (2026년 12월 31일 확인 · 2026년 귀속·2027년 5월 신고 기준)</p>
+    <p>이 페이지는 일반적인 정보 제공용이며 세무 자문이 아닙니다. 실제 신고 전 국세청 홈택스·관할 세무서·세무사 등 전문가와 확인하세요. 개인정보를 수집·저장·전송하지 않으며 모든 계산은 이용자 브라우저에서만 실행됩니다.</p>
+  </div>
+</footer>
+
+<noscript><div class="noscript">이 계산기를 쓰려면 브라우저에서 JavaScript를 허용해 주세요. 모든 계산은 기기 안에서만 이뤄집니다.</div></noscript>
+
+<script src="app.js?v=20261231a" defer></script>
+</body>
+</html>
