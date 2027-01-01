@@ -779,6 +779,15 @@ input[type="date"].num-input { min-width: 0; padding: 10px 8px; font-size: 14px;
 @media (min-width: 720px) {
   .crosslink-grid.cols-5 { grid-template-columns: 1fr 1fr; }
 }
+.crosslink-grid.cols-6 { grid-template-columns: 1fr; }
+.crosslink-grid.cols-6 .crosslink { flex-direction: column; align-items: stretch; }
+.crosslink-grid.cols-6 .crosslink .btn { width: 100%; }
+@media (min-width: 720px) {
+  .crosslink-grid.cols-6 { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1000px) {
+  .crosslink-grid.cols-6 { grid-template-columns: repeat(3, 1fr); }
+}
 .checks-single { margin-top: 10px; }
 .checks-single .check { font-size: 13.5px; }
 .help + .checks { margin-top: 10px; }
