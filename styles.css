@@ -771,6 +771,14 @@ input[type="date"].num-input { min-width: 0; padding: 10px 8px; font-size: 14px;
 @media (min-width: 720px) {
   .crosslink-grid.cols-4 { grid-template-columns: 1fr 1fr; }
 }
+
+/* 자매 계산기 5열 (6호 추가) */
+.crosslink-grid.cols-5 { grid-template-columns: 1fr; }
+.crosslink-grid.cols-5 .crosslink { flex-direction: column; align-items: stretch; }
+.crosslink-grid.cols-5 .crosslink .btn { width: 100%; }
+@media (min-width: 720px) {
+  .crosslink-grid.cols-5 { grid-template-columns: 1fr 1fr; }
+}
 .checks-single { margin-top: 10px; }
 .checks-single .check { font-size: 13.5px; }
 .help + .checks { margin-top: 10px; }
